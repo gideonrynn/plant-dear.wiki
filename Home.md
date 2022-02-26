@@ -9,3 +9,12 @@ Here is an edit.
 Here is an edit.
 
 > Here is a blockquote
+
+
+```json
+{
+  "firstName": "Jane",
+  "lastName": "Smith",
+  "age": 40
+}
+```
