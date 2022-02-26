@@ -4,7 +4,7 @@
 * To Do
   - Section #1
   - Section #2
-* Editing
+* Experience
   - Section #1
   - Section #2
 
