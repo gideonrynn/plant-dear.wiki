@@ -1,10 +1,10 @@
 # Pages
 
-* Home
-* To Do
+Home
+To Do
   - Section #1
   - Section #2
-* Experience
+Experience
   - Section #1
   - Section #2
 
