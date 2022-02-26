@@ -12,3 +12,4 @@
 * [[Home]]
 [[To Do]]
 [[Experience]]
+[[How To Use This Wiki]]
