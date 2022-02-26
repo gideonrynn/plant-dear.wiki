@@ -1,0 +1,3 @@
+Github has existing information on how to update and manage wikis: https://docs.github.com/en/communities/documenting-your-project-with-wikis
+
+For our process, text can be entirely managed on Github in the wiki tab. Assets (images, other content) are managed in a local copy of the wiki repository. This allows to always ensure that editors for the wiki pages can modify and maintain access to the same assets.
