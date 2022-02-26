@@ -9,6 +9,6 @@
   - Section #2
 
 ## Table of Contents
-
+- [[Home]]
 - [[To Do]]
 - [[Experience]]
