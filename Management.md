@@ -3,7 +3,7 @@ This application uses MongoDB Atlas to host it's db.
 https://www.mongodb.com/
 
 
-When using the MongoDB Atlas GUI to see data, use the insert document option. This inserting as an array of objects, and therefore requires brackets and commas between each object:
+When using the MongoDB Atlas GUI to sees data, use the insert document option. This inserting as an array of objects, and therefore requires brackets and commas between each object:
 
 ```
 [
