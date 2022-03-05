@@ -13,7 +13,7 @@ Here is an edit.
 
 ```json
 {
-  "firstName": "Jane",
+  "firstName": "Sarah",
   "lastName": "Smith",
   "age": 40
 }
