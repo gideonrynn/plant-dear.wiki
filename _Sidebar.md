@@ -5,3 +5,4 @@
 * [[How To Use This Wiki]]
 * [[Troubleshooting]]
 * [[Management]]
+* [[Changelog]]
