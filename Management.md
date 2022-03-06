@@ -1,3 +1,5 @@
+
+# Database
 This application uses MongoDB Atlas to host it's db.
 
 https://www.mongodb.com/
@@ -13,3 +15,11 @@ When using the MongoDB Atlas GUI to sees data, use the insert document option. T
   {"zone":"4a","rangeLow":"-30.0", "rangeHigh":"-25.0","createdAt":"2021-04-04","updatedAt":"2021-04-04"}
 ]
 ```
+
+# Dependencies
+
+Use npm update to update to the latest safe versions.
+
+Use npm outdated to see stable versions and latest versions 
+
+Using npm i package@latest to update to the latest version of a package.
