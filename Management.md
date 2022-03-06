@@ -18,8 +18,8 @@ When using the MongoDB Atlas GUI to sees data, use the insert document option. T
 
 # Dependencies
 
-Use npm update to update to the latest safe versions.
+Use `npm update` to update to the latest safe versions.
 
-Use npm outdated to see stable versions and latest versions 
+Use `npm outdated` to see stable versions and latest versions 
 
-Using npm i package@latest to update to the latest version of a package.
+Using `npm i package@latest` to update to the latest version of a package.
