@@ -23,3 +23,5 @@ Use `npm update` to update to the latest safe versions.
 Use `npm outdated` to see stable versions and latest versions 
 
 Using `npm i package@latest` to update to the latest version of a package.
+
+Use npm audit to see what dependencies have security vulnerabilities, and npm audit fix to address them. The dependencies that are not identified in the package.json - meaning dependencies of other dependencies - can be updated and tested locally this way.
