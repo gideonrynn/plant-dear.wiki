@@ -17,7 +17,9 @@ https://stackoverflow.com/questions/71892543/heroku-and-github-items-could-not-b
 
 From the local repository's root directory, enter these commands:
 
+``
 $ git pull origin
+``
 This pulls your repo from GitHub, assuming that origin is your GitHub remote repo. Change this depending on your local setup. This will make sure all changes committed to GitHub are in your local git repo.
 $ git checkout branch-to-deploy
 This will checkout the branch you wish to deploy, for example master or main. You don't strictly need to do this if you are already working on this branch locally.
