@@ -15,6 +15,12 @@ heroku logs --app --plant-dear
 If the Github connection is not working for deployments, you can utilize the Heroku CLI to accomplish the same thing. 
 https://stackoverflow.com/questions/71892543/heroku-and-github-items-could-not-be-retrieved-internal-server-error
 
+Perform login with the heroku login command
+``
+$ heroku login
+``
+You will be prompted with your default browser window for completing the login at the Heroku portal.
+
 From the local repository's root directory, enter these commands:
 
 ``
