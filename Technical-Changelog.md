@@ -1,3 +1,5 @@
+## 8/1/22
+When visiting the planning page, the dates were not showing as expected. Refactored the code to pull the actual dates, not try to assign them on the day number with that other logic.
 
 ## 3/6/22
 
