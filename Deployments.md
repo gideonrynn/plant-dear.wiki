@@ -4,7 +4,11 @@ Current deployments are managed to Heroku via the Heroku CLI. Pre-2022, deployme
 
 Note that the Github Action will report when it has successfully completed it's steps, NOT when the application is successfully deployed on Heroku. The application will need to be manually checked to verify that the Heroku side of the deployment was successful.
 
+## Troubleshooting Deployments
 To troubleshoot, use the Heroku CLI to view the logs. If this is not already installed on your machine, use the following: https://devcenter.heroku.com/articles/heroku-cli
+
+
+## Heroku CLI
 
 You can see heroku --help to see a list of commands.
 https://devcenter.heroku.com/articles/logging#view-logs-with-the-heroku-cli
