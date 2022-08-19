@@ -1,7 +1,7 @@
 ## Table of Contents
 * [[Home]]
 * [[To Do]]
-* [[Experience]]
+* [[Tips]]
 * [[How To Use This Wiki]]
 * [[Deployments]]
 * [[Troubleshooting]]
