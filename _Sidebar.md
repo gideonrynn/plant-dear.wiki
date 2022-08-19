@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Configuration]]
 * [[Deployments]]
+* [[Structure]]
 * [[Technical Changelog]]
 * [[To Do]]
 * [[Tips]]
