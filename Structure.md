@@ -13,3 +13,9 @@ Further detail: I kept using non-state variables here because useContext seemed 
 
 # Spotlight
 In an effort to build in appreciation for existing plants, show one plant per [insert increment] and allow user to click and be directed to it's plant page. Considering whether or not this should also map to it's own page, or if the built in plant details component is enough.
+
+### Completed
+* fix css, which is largely copied from Recent Additions. need to untangle it and keep it specific. - done
+* update plant card to display what needs to be shown here. it has a lot of the same logic. - done
+* utilize shared functions from date utils - done
+* remove inactive plant status, only active is being passed in from the context on the home component - done
