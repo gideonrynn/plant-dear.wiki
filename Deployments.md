@@ -1,6 +1,6 @@
 This repository is connected to Heroku, which is configured to automatically build the application once a merge request to main is successful. Using the sd account.
 
-Current deployments are managed to Heroku via the Heroku CLI. Pre-2022, deployments were handled automatically by the Github-Heroku integration, which deployed the app to Heroku when merges to main were successful. Following the Salesforce security breach, the Github integration was disabled. Deployments for this app have been managed using the Heroku CLI.
+Current deployments are managed to Heroku via the Heroku CLI. Pre-2022, deployments were handled automatically by the Github-Heroku integration, which deployed the app to Heroku when merges to main were successful. Following the Salesforce-Heroku security breach that originated from Github, the Github integration was disabled. Deployments for this app have been managed using the Heroku CLI.
 
 To troubleshoot, use the Heroku CLI to view the logs. If this is not already installed on your machine, use the following: https://devcenter.heroku.com/articles/heroku-cli
 
