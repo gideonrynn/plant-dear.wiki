@@ -1,7 +1,7 @@
 ## Table of Contents
 * [[Home]]
 * [[Deployments]]
-* [[Management]]
+* [[Configuration]]
 * [[Technical Changelog]]
 * [[To Do]]
 * [[Tips]]
