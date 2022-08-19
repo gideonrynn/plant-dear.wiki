@@ -1,6 +1,3 @@
-# Structure
-
-
 ## Home Components
 Centralized place for all of the components that will show up on the Home page if it is not loading.
 
